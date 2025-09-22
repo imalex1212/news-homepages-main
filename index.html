@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="index.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Overpass:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>News homepage</title>
+</head>
+
+<body>
+
+  <!-- 
+  Gray-300: #C5C6CE 
+  Gray-200: #D8D8D8
+  Navy-950: #00001A
+  Navy-600: #5E607A
+  Gold-400: #E9AA52
+  Red-500:  #F15D51
+  -->
+
+  <main class="min-h-screen bg-white  lg:px-[165px] lg:py-[89px] md:px-20 py-7 px-4 relative">
+    <header class="w-full mb-16 flex justify-between items-center">
+      <!-- Logo -->
+      <img src="./assets/images/logo.svg" alt="Logo W" class="object-cover">
+      <!-- Desktop nav bar -->
+      <nav class="hidden lg:flex gap-10 items-center text-[#5E607A] text-preset-6">
+        <a href="#home" class="hover:text-[#F15D51]">Home</a>
+        <a href="#new" class="hover:text-[#F15D51]">New</a>
+        <a href="#popular" class="hover:text-[#F15D51]">Popular</a>
+        <a href="#trending" class="hover:text-[#F15D51]">Trending</a>
+        <a href="#Categoies" class="hover:text-[#F15D51]">Categories</a>
+      </nav>
+
+      <!-- Mobile navbar -->
+      <nav class="lg:hidden mobile-nav">
+        <button id="burger-bar" class="my-center burger-bar"><img src="./assets/images/icon-menu.svg" alt="icon-menu"
+            class=" w-full h-full"></button>
+        <div id="mobile-menu" class="w-full md:max-w-[456px] max-w-[256px]  
+            absolute z-10 top-0 right-0 h-full 
+            py-[27px] px-[21px] md:px-[36px] 
+            flex md:flex-row flex-col bg-white gap-22 md:gap-0
+           hidden transtion-all duration-400">
+
+          <!-- Links -->
+          <div class="w-2/3 flex flex-col gap-8 text-[18px] font-normal text-[#00001A]">
+            <a href="#home" class="hover:text-[#F15D51]">Home</a>
+            <a href="#new" class="hover:text-[#F15D51]">New</a>
+            <a href="#popular" class="hover:text-[#F15D51]">Popular</a>
+            <a href="#trending" class="hover:text-[#F15D51]">Trending</a>
+            <a href="#categories" class="hover:text-[#F15D51]">Categories</a>
+          </div>
+
+          <!-- Button -->
+          <button id="close-menu" class="md:ml-4 md:self-start self-end order-first md:order-none whitespace-nowrap">
+            <img src="./assets/images/icon-menu-close.svg" alt="icon-menu-close">
+          </button>
+        </div>
+      </nav>
+
+
+    </header>
+
+    <section id="home" class="w-full grid lg:grid-cols-3 gap-8">
+      <!-- Main Article -->
+      <div class="grid gap-6 col-span-2">
+        <!-- Img main -->
+        <div>
+          <img src="./assets/images/image-web-3-desktop.jpg" alt="image-web-3" class="hidden md:block object-cover">
+          <img src="./assets/images/image-web-3-desktop.jpg" alt="image-web-3" class="block md:hidden object-cover">
+        </div>
+        <div class="grid lg:grid-cols-2 lg:gap-8 gap-6">
+          <!-- Atricle title -->
+          <h2 class="text-preset-1 text-preset-2 text-gray-950">The Bright Future of Web 3.0?</h2>
+          <div class="lg:space-y-8 space-y-6">
+            <p class="text-[#5E607A] text-preset-6">We dive into the next evolution of the web that claims to put the
+              power of the platforms back into the
+              hands of the people. But is it really fulfilling its promise?</p>
+            <button
+              class="px-8 py-2 flex items-center justify-center text-[#00001A] text-preset-7 bg-[#F15D51] hover:bg-[#00001A] hover:text-white">READ
+              MORE</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Side article -->
+      <div class="lg:px-6 lg:py-4 md:px-10 md:py-8 px-6 py-4 bg-[#00001A] w-full col-span-2 lg:col-span-1">
+        <h1 class="mb-8 text-[#E9AA52] text-preset-3">
+          New
+        </h1>
+        <div class="pb-8 border-b border-[#979797] w-full space-y-2 group">
+          <h2 class="text-white text-preset-4 group-hover:text-[#E9AA52] cursor-pointer">Hydrogen VS Electric Cars</h2>
+          <p class="text-[#C5C6CE] text-preset-6">Will hydrogen-fueled cars ever catch up to EVs?</p>
+        </div>
+        <div class="py-8 border-b border-[#979797] w-full space-y-2 group">
+          <h2 class="text-white text-preset-4 group-hover:text-[#E9AA52] cursor-pointer">The Downsides of AI Artistry
+          </h2>
+          <p class="text-[#C5C6CE] text-preset-6">What are the possible adverse effects of on-demand AI image
+            generation?</p>
+        </div>
+        <div class="pt-8  w-full space-y-2 group">
+          <h2 class="text-white text-preset-4 group-hover:text-[#E9AA52] cursor-pointer">Is VC Funding Drying Up?</h2>
+          <p class="text-[#C5C6CE] text-preset-6">Private funding by VC firms is down 50% YOY. We take a look at what
+            that means.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="flex lg:gap-10 gap-8 mt-16 h-full lg:max-h-[129px] lg:flex-row flex-col">
+      <div class="space-x-6 flex">
+        <img src="./assets/images/image-retro-pcs.jpg" alt="image-retro-pcs" class="w-[100px] h-[130px]">
+        <div class="text-left my-auto space-y-2">
+          <h1 class="text-preset-3 text-[#F15D51]">01</h1>
+          <h2 class="text-preset-5 text-[#00001A]">Reviving Retro PCs</h2>
+          <p class="text-preset-6 text-[#5E607A]">What happens when old PCs are given modern upgrades?</p>
+        </div>
+      </div>
+      <div class="space-x-6 flex">
+        <img src="./assets/images/image-top-laptops.jpg" alt="image-retro-pcs" class="w-[100px] h-[130px]">
+        <div class="text-left my-auto space-y-2">
+          <h1 class="text-preset-3 text-[#F15D51]">02</h1>
+          <h2 class="text-preset-5 text-[#00001A]">Top 10 Laptops of 2022</h2>
+          <p class="text-preset-6 text-[#5E607A]">Our best picks for various needs and budgets.</p>
+        </div>
+      </div>
+      <div class="space-x-6 flex">
+        <img src="./assets/images/image-gaming-growth.jpg" alt="image-retro-pcs" class="w-[100px] h-[130px]">
+        <div class="text-left my-auto space-y-2">
+          <h1 class="text-preset-3 text-[#F15D51]">03</h1>
+          <h2 class="text-preset-5 text-[#00001A]">The Growth of Gaming</h2>
+          <p class="text-preset-6 text-[#5E607A]">How the pandemic has sparked fresh opportunities.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+</body>
+<script src="index.js"></script>
+
+</html>
